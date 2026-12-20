@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A crew tip on Outstation</title>
+<meta name="description" content="A crew tip on Outstation, for verified airline crew.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Outstation">
+<meta property="og:title" content="A crew tip on Outstation">
+<meta property="og:description" content="For verified airline crew.">
+<meta property="og:image" content="https://outstation.dovestar.co.uk/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Outstation logo">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="A crew tip on Outstation">
+<meta name="twitter:description" content="For verified airline crew.">
+<meta name="twitter:image" content="https://outstation.dovestar.co.uk/share.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header><div class="bar"><div class="logo" aria-hidden="true">✈︎</div><div><div class="name">outstation</div><div class="sub">A private trip guide for airline crew</div></div></div></header>
+<main><article class="share">
+<h1>A crew tip on Outstation, for verified airline crew</h1>
+<p>Outstation is a private iPhone guide where airline crew share tips on where to eat, what to do and how to make the most of time down route.</p>
+<p class="buttons">
+<a class="button" id="open" href="outstation://">Open in Outstation</a>
+<a class="button secondary" href="https://apps.apple.com/app/outstation/id0000000000">Get Outstation on the App Store</a>
+</p>
+<p class="small">Tips are only shown in the app, to signed-in crew.</p>
+</article></main>
+<footer><nav><a href="/privacy/">Privacy policy</a><a href="/terms/">Terms of use</a><a href="/guidelines/">Community guidelines</a></nav>
+Outstation is run by Dovestar Limited, registered in England and Wales, company number 17445391.</footer>
+<script>
+// Only reads the code in this page's own address, for the button. Nothing is sent anywhere.
+(function () {
+  var code = new URLSearchParams(location.search).get("c") || "";
+  if (/^[A-HJ-NP-Za-km-np-z2-9]{8}$/.test(code)) {
+    document.getElementById("open").href = "outstation://share/" + code;
+  }
+})();
+</script>
+</body>
+</html>

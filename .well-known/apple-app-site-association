@@ -1,0 +1,12 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["62CHA7W2W3.com.dovestarlimited.outstation"],
+        "components": [
+          { "/": "/p/*", "comment": "Shared crew tips" }
+        ]
+      }
+    ]
+  }
+}
